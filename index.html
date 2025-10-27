@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neighborhood Runner — Local Errand Service</title>
+    <meta name="description" content="Affordable local errand service: dry cleaning, post office, pharmacy, groceries, light deliveries. Reliable, friendly, on time." />
+    <meta property="og:title" content="Neighborhood Runner — Local Errand Service" />
+    <meta property="og:description" content="Affordable local errand service: dry cleaning, post office, pharmacy, groceries, light deliveries. Reliable, friendly, on time." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header id="header">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="brand">RoadRunnerErrands</div>
+          <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <nav class="nav" id="nav">
+            <a href="#services">Services</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="#contact" class="btn-primary-small">Book</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-main">
+              <h1>Local errands, done right—on your schedule.</h1>
+              <p class="hero-subtitle">Dry cleaning, post office, pharmacy, groceries, light deliveries. You relax—I'll run.</p>
+              <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Book an errand</a>
+                <a href="#services" class="btn-secondary">See services</a>
+              </div>
+              <div class="trust-badges">
+                <div class="badge-row">
+                  <span>Trusted</span>
+                  <span>•</span>
+                  <span>On-time</span>
+                  <span>•</span>
+                  <span>Friendly</span>
+                </div>
+                <div class="badge-row">
+                  <span>Flexible hours</span>
+                  <span>•</span>
+                  <span>Senior-friendly</span>
+                </div>
+              </div>
+            </div>
+            <div class="hero-card">
+              <h3>Today's Specials</h3>
+              <ul class="specials-list">
+                <li>Pharmacy pickup</li>
+                <li>Grocery drop-off</li>
+                <li>Post office run</li>
+                <li>Dry cleaning</li>
+              </ul>
+              <p class="specials-note">$20–$30 per errand • Retainers available</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="container">
+          <h2>Services</h2>
+          <div class="services-grid">
+            <div class="service-card">
+              <h3>Pharmacy & Groceries</h3>
+              <p>Prescription pick-up and grocery runs with doorstep delivery.</p>
+            </div>
+            <div class="service-card">
+              <h3>Post Office & Shipping</h3>
+              <p>Mail drop-offs, package returns, and postage help.</p>
+            </div>
+            <div class="service-card">
+              <h3>Dry Cleaning & Laundry</h3>
+              <p>Pick-up / drop-off for dry cleaning and local laundries.</p>
+            </div>
+            <div class="service-card">
+              <h3>Light Deliveries</h3>
+              <p>Small-item deliveries for neighbors and local shops.</p>
+            </div>
+            <div class="service-card">
+              <h3>Errands for Seniors</h3>
+              <p>Gentle, patient assistance—door-to-door and right to the counter.</p>
+            </div>
+            <div class="service-card">
+              <h3>Custom Requests</h3>
+              <p>Have a special errand? Ask! If it's local and legal, I can likely help.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing" id="pricing">
+        <div class="container">
+          <h2>Pricing</h2>
+          <div class="pricing-grid">
+            <div class="pricing-card">
+              <div class="price-header">
+                <div class="price">$20–$30</div>
+                <div class="price-unit">per errand</div>
+              </div>
+              <ul class="price-features">
+                <li>Includes up to 6 miles round trip</li>
+                <li>Additional miles: $0.75/mi</li>
+                <li>Shopping time billed after 30 min: $10/15 min</li>
+              </ul>
+            </div>
+            <div class="pricing-card featured">
+              <div class="price-header">
+                <div class="price">$149</div>
+                <div class="price-unit">Monthly retainer</div>
+              </div>
+              <ul class="price-features">
+                <li>Up to 8 errands / month</li>
+                <li>Priority scheduling</li>
+                <li>Great for seniors & busy families</li>
+              </ul>
+            </div>
+          </div>
+          <p class="pricing-note">* Receipts provided. Client reimburses purchases. Cash, card, and digital payments accepted.</p>
+        </div>
+      </section>
+
+      <section class="how-it-works" id="how-it-works">
+        <div class="container">
+          <h2>How it works</h2>
+          <div class="steps-grid">
+            <div class="step">
+              <div class="step-number">1</div>
+              <p>Send your request with date, time, and pickup info.</p>
+            </div>
+            <div class="step">
+              <div class="step-number">2</div>
+              <p>Get a quick confirmation and estimated total.</p>
+            </div>
+            <div class="step">
+              <div class="step-number">3</div>
+              <p>I complete your errand and deliver to your door.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ✅ UPDATED ABOUT ME (email removed here as requested) -->
+      <section class="about" id="about">
+        <div class="container">
+          <h2>About Me</h2>
+          <p class="about-text">
+            I'm Heidi Jo, a dependable driver with years of customer-service experience.
+            I love helping my neighbors save time and reduce stress. Reliable, respectful, and right on time.
+          </p>
+        </div>
+      </section>
+
+      <section class="service-area" id="service-area">
+        <div class="container">
+          <h2>Service area & hours</h2>
+          <div class="area-hours-grid">
+            <div class="area-info">
+              <h3>Service Area</h3>
+              <p>Your City + 10 miles. Larger trips available by request.</p>
+            </div>
+            <div class="hours-info">
+              <h3>Hours</h3>
+              <ul class="hours-list">
+                <li><span>Mon–Fri:</span> 9:00a – 5:00p</li>
+                <li><span>Sat:</span> 10:00a – 2:00p</li>
+                <li><span>Sun:</span> Closed</li>
+              </ul>
+              <p class="hours-note">After-hours available with advance notice.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ✅ CONTACT with new "Email me" button -->
+      <section class="contact" id="contact">
+        <div class="container">
+          <h2>Book an errand</h2>
+          <p class="contact-intro">No payment required to request. I'll confirm availability and quote before starting.</p>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="fullName">Full name *</label>
+              <input type="text" id="fullName" name="fullName" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" name="phone" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email (optional)</label>
+              <input type="email" id="email" name="email" />
+            </div>
+            <div class="form-group">
+              <label for="errandType">Errand type</label>
+              <select id="errandType" name="errandType">
+                <option value="Pharmacy pickup">Pharmacy pickup</option>
+                <option value="Groceries">Groceries</option>
+                <option value="Post office">Post office</option>
+                <option value="Dry cleaning">Dry cleaning</option>
+                <option value="Light delivery">Light delivery</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="details">Details</label>
+              <textarea id="details" name="details" rows="4" placeholder="Pickup location(s), ideal time, notes…"></textarea>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="preferredDate">Preferred date</label>
+                <input type="date" id="preferredDate" name="preferredDate" />
+              </div>
+              <div class="form-group">
+                <label for="preferredTime">Preferred time</label>
+                <input type="time" id="preferredTime" name="preferredTime" />
+              </div>
+            </div>
+            <div class="form-buttons">
+              <button type="submit" class="btn-primary">Send request</button>
+              <button type="button" class="btn-secondary" id="textInstead">Text instead</button>
+              <a
+                class="btn-secondary"
+                href="mailto:rrerrandsbyjo@gmail.com?subject=Errand%20Request&body=Hi%20Heidi%20Jo,%0A%0AI%27d%20like%20help%20with%3A%20%5BPharmacy%20pickup%2FGroceries%2FPost%20office%2FDry%20cleaning%2FLight%20delivery%2FOther%5D.%0A%0APickup%20location(s):%0APreferred%20date%20%2F%20time:%0ANotes:%0A%0AThanks!"
+                >Email me</a
+              >
+            </div>
+          </form>
+          <div class="contact-cta">
+            <a href="tel:(931) 338-9380" class="btn-call">Call now</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-info">
+            <div class="footer-brand">Neighborhood Runner</div>
+            <div class="footer-contact">
+              <span>(931) 338-9380</span>
+              <span>•</span>
+              <span>rrerrandsbyjo@gmail.com</span>
+            </div>
+          </div>
+          <div class="footer-cta">
+            <a href="#contact" class="btn-secondary">Book now</a>
+          </div>
+        </div>
+        <div class="footer-copyright">
+          <p>&copy; <span id="currentYear"></span> Neighborhood Runner • All rights reserved</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "RoadRunnerErrands",
+      "alternateName": "Neighborhood Runner",
+      "description": "Affordable local errand service: dry cleaning, post office, pharmacy, groceries, light deliveries.",
+      "telephone": "(931) 338-9380",
+      "email": "rrerrandsbyjo@gmail.com",
+      "priceRange": "$20-$149",
+      "areaServed": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "address": "Your City"
+        },
+        "geoRadius": "10 miles"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "10:00",
+          "closes": "14:00"
+        }
+      ]
+    }
+    </script>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
